@@ -1,0 +1,55 @@
+.todo {
+  min-height: 56px;
+  // max-height: 72px;
+  //   max
+
+  display: flex;
+
+  gap: 8px;
+  padding: 8px;
+  padding-left: 8px;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px -4px 3px -2px inset;
+}
+
+.circle {
+  display: flex;
+  cursor: pointer;
+}
+
+.iconWrap {
+  width: 48px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  svg {
+    width: 36px;
+    path {
+      stroke: lightgray;
+    }
+    circle {
+      stroke: lightgray;
+    }
+  }
+}
+
+.todoText {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  padding-left: 16px;
+  user-select: none;
+  max-width: 100%;
+
+  word-break: break-all; /* Переносит отдельные символы */
+  overflow-wrap: anywhere; /* Переносит слова в любом месте */
+}
+
+.lineThrough {
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+  text-decoration-color: lightgray;
+  color: lightgray;
+  font-weight: 300;
+}
