@@ -1,5 +1,6 @@
 {
-  "name": "my-app",
+  "name": "mindbox_todos",
+  "homepage":"https://chunaai.github.io/mindbox_todos/",
   "version": "0.1.0",
   "private": true,
   "dependencies": {
