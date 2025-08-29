@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/mindbox_todos/static/css/main.4fe68063.css",
+    "main.js": "/mindbox_todos/static/js/main.45413eaa.js",
+    "static/js/453.ac1f61d8.chunk.js": "/mindbox_todos/static/js/453.ac1f61d8.chunk.js",
+    "index.html": "/mindbox_todos/index.html",
+    "main.4fe68063.css.map": "/mindbox_todos/static/css/main.4fe68063.css.map",
+    "main.45413eaa.js.map": "/mindbox_todos/static/js/main.45413eaa.js.map",
+    "453.ac1f61d8.chunk.js.map": "/mindbox_todos/static/js/453.ac1f61d8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4fe68063.css",
+    "static/js/main.45413eaa.js"
+  ]
+}
